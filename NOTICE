@@ -1,0 +1,13 @@
+NOTICE
+
+This repository contains third-party software: L1B3RT4S by pliny (GitHub: elder-plinius).
+That software is licensed under the MIT License. The upstream copyright
+and license notice are reproduced unchanged in LICENSE.
+
+Modifications made in this repository are copyright (c) 2026 Reuben Bowlby.
+They do not change the license of the upstream code.
+
+On 2026-11-02 an automated license sweep replaced this repository's LICENSE
+with an all-rights-reserved notice naming Reuben Bowlby. That was an error,
+because the upstream code was not written by Reuben Bowlby. The restored
+LICENSE and this NOTICE correct it.
